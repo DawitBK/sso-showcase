@@ -2,13 +2,13 @@
 
 A custom OpenID Connect identity provider with an admin console and an application launcher: one sign-in for every system in an organisation. I chose to build it in-house after evaluating Keycloak, Authentik and Zitadel, because the platform needed identity rules of its own (per-application roles, a hash-chained audit trail, offline-signed licences) that are easier to own than to bolt on.
 
-> **This is the public showcase.** It holds the write-up, screenshots and a live demo. The source code is private; see [Source access](#source-access).
+> **This is the public showcase.** It holds the write-up, screenshots and a live demo. The source code is private; see [Source access](#source-access). A company-neutral edition of the same code is public: [sso-saas](https://github.com/DawitBK/sso-saas).
 
 | | |
 |---|---|
 | **What it is** | OpenID Connect provider, admin console and application launcher |
 | **Stack** | Node.js, TypeScript, Express 5, `oidc-provider`, PostgreSQL, Next.js 16 |
-| **Quality** | 831 automated tests in 61 suites, with the test report generated and checked in CI |
+| **Quality** | 1,009 automated tests in 75 suites, with the test report generated and checked in CI |
 | **Live demo** | [Open it from the portfolio](https://dawitbkportfolio.vercel.app/#demos), which shows whether the demo server is online and has the sandbox login |
 | **My role** | Architect and lead engineer: requirements, design, build, deployment and verification |
 
@@ -65,7 +65,7 @@ flowchart LR
 
 ## Quality and operations
 
-- 831 automated tests covering the OIDC flows, admin actions, audit chain, licensing, incident handling, client validation and edge cases such as client-address handling behind a proxy.
+- 1,009 automated tests covering the OIDC flows, admin actions, audit chain, licensing, incident handling, client validation and edge cases such as client-address handling behind a proxy.
 - Typed contracts at the boundaries, reviewed SQL migrations and least-privilege database access.
 - A written requirements set (BRD, FRD, TDD), an architecture document, an integration guide with the exact settings and code for connecting a new system, an operations runbook, an audit report and a completion register.
 - Releases are signed and rehearsed in a production-like environment before they reach the live server.

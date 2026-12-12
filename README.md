@@ -8,7 +8,7 @@ A custom OpenID Connect identity provider with an admin console and an applicati
 |---|---|
 | **What it is** | OpenID Connect provider, admin console and application launcher |
 | **Stack** | Node.js, TypeScript, Express 5, `oidc-provider`, PostgreSQL, Next.js 16 |
-| **Quality** | 1,009 automated tests in 75 suites, with the test report generated and checked in CI |
+| **Quality** | 1,032 automated tests in 76 suites, with the test report generated and checked in CI |
 | **Live demo** | [Open it from the portfolio](https://dawitbkportfolio.vercel.app/#demos), which shows whether the demo server is online and has the sandbox login |
 | **My role** | Architect and lead engineer: requirements, design, build, deployment and verification |
 
@@ -65,7 +65,7 @@ flowchart LR
 
 ## Quality and operations
 
-- 1,009 automated tests covering the OIDC flows, admin actions, audit chain, licensing, incident handling, client validation and edge cases such as client-address handling behind a proxy.
+- 1,032 automated tests covering the OIDC flows, admin actions, audit chain, licensing, incident handling, client validation and edge cases such as client-address handling behind a proxy.
 - Typed contracts at the boundaries, reviewed SQL migrations and least-privilege database access.
 - A written requirements set (BRD, FRD, TDD), an architecture document, an integration guide with the exact settings and code for connecting a new system, an operations runbook, an audit report and a completion register.
 - Releases are signed and rehearsed in a production-like environment before they reach the live server.
